@@ -12,11 +12,11 @@
 	"url": "https://github.com/arixbit/xiaomu-desktop",
 	"repo": "arixbit/xiaomu-desktop",
 	"summary": {
-		"en": "A native macOS and Windows player for your own TVBox configs, IPTV lists, cloud drives and local videos.",
-		"zh-CN": "macOS + Windows 原生播放器，播放自备的 TVBox 配置、IPTV 列表、网盘和本地视频。",
-		"zh-TW": "macOS + Windows 原生播放器，播放自備的 TVBox 設定、IPTV 清單、雲端硬碟和本機影片。",
-		"ja": "自分の TVBox 設定、IPTV リスト、クラウドドライブ、ローカル動画を再生する macOS / Windows ネイティブプレーヤー。",
-		"ko": "자신의 TVBox 설정, IPTV 목록, 클라우드 드라이브와 로컬 동영상을 재생하는 macOS / Windows 네이티브 플레이어。"
+		"en": "A native macOS and Windows player for your own TVBox configs, IPTV lists and local videos.",
+		"zh-CN": "macOS + Windows 原生播放器，播放自备的 TVBox 配置、IPTV 列表和本地视频。",
+		"zh-TW": "macOS + Windows 原生播放器，播放自備的 TVBox 設定、IPTV 清單和本機影片。",
+		"ja": "自分の TVBox 設定、IPTV リスト、ローカル動画を再生する macOS / Windows プレーヤー。",
+		"ko": "자신의 TVBox 설정, IPTV 목록과 로컬 동영상을 재생하는 macOS / Windows 플레이어。"
 	},
 	"description": {
 		"en": "A player for macOS and Windows, drawn with MyGo's native UI with no web frontend. Import your own TVBox configuration or IPTV list to search titles across every source at once, pick a line and episode, switch sources mid-playback, and continue where you left off; your own cloud drives and AList work too, signed in with your own account. Local video files open with a double-click in common formats, with danmaku matched automatically. It is only a player and provides no content of its own.",
